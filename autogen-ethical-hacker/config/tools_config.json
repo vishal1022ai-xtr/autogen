@@ -1,0 +1,13 @@
+{
+    "nmap_path": "/usr/bin/nmap",
+    "masscan_path": "/usr/bin/masscan",
+    "gobuster_path": "/usr/bin/gobuster",
+    "sqlmap_path": "/usr/bin/sqlmap",
+    "hydra_path": "/usr/bin/hydra",
+    "john_path": "/usr/bin/john",
+    "subfinder_path": "/usr/bin/subfinder",
+    "theHarvester_path": "/usr/bin/theHarvester",
+    "wpscan_path": "/usr/bin/wpscan",
+    "nikto_path": "/usr/bin/nikto",
+    "msfrpcd_path": "/usr/bin/msfrpcd"
+}

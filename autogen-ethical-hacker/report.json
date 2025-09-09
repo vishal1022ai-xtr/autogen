@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "api": "gpt-oss",
+      "error": "'str' object has no attribute 'get'"
+    }
+  ]
+}
